@@ -3,10 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow" data-podglad>
 <title>Wykończenia wnętrz Czempiń - gładzie, malowanie, ściany dekoracyjne | EKG-Decor</title>
 <meta name="description" content="EKG-Decor z Czempinia: gładzie maszynowe i natryskowe, malowanie natryskowe, beton architektoniczny, lamele, ściany 3D, drzwi, panele, zabudowy g/k i sufity rastrowe.">
-<meta name="robots" content="noindex,nofollow">
+<link rel="canonical" href="https://ekg-decor.pl/">
+<meta property="og:title" content="Wykończenia wnętrz Czempiń - gładzie, malowanie, ściany dekoracyjne | EKG-Decor">
+<meta property="og:description" content="EKG-Decor z Czempinia: gładzie maszynowe i natryskowe, malowanie natryskowe, beton architektoniczny, lamele, ściany 3D, drzwi, panele, zabudowy g/k i sufity rastrowe.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ekg-decor.pl/">
+<meta property="og:image" content="https://ekg-decor.pl/img/hero-1600.webp">
 <meta name="theme-color" content="#081A2B">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "HomeAndConstructionBusiness", "name": "EKG-Decor Sp. z o.o.", "url": "https://ekg-decor.pl/", "image": "https://ekg-decor.pl/img/hero-1600.webp", "logo": "https://ekg-decor.pl/img/logo-ekg.webp", "email": "biuro.ekg.decor@gmail.com", "address": {"@type": "PostalAddress", "streetAddress": "ul. Czereśniowa 15A/1", "postalCode": "64-020", "addressLocality": "Czempiń", "addressCountry": "PL"}, "taxID": "6981874031", "areaServed": "Czempiń i okolice"}</script>
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/archivo-latin-600.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" as="image" href="img/heromob-800.webp" media="(max-width:760px)">
@@ -53,6 +60,7 @@ p{margin:0}
 .hero .lead{margin-top:20px;font-size:clamp(17px,1.35vw,20px);max-width:31em;color:#E3E9EF}
 .puls{display:block;width:min(420px,100%);height:auto;margin:28px 0 30px;color:var(--ziel)}
 .hero .mail{display:block;margin-top:18px;font-size:15px;color:#C9D3DD}
+.menu a.on{color:var(--ziel-c);box-shadow:inset 0 -3px 0 var(--ziel)}
 .hero .mail a{text-decoration:none;border-bottom:1px solid rgba(255,255,255,.35)}
 
 /* usługi */
@@ -195,24 +203,88 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--ziel);outline-of
   .puls{margin:12px 0 16px}
   .hero .mail{display:none}
 }
+
+/* podstrony */
+.ph{background:var(--granat);color:#E3E9EF;padding:clamp(44px,6vw,90px) 0 clamp(40px,5vw,76px);position:relative;overflow:hidden}
+.ph h1{color:#fff;font-size:clamp(34px,4.2vw,60px);max-width:18ch}
+.ph .lead{margin-top:18px;font-size:clamp(17px,1.3vw,20px);max-width:40em;color:#C9D3DD}
+.ph .puls{margin:24px 0 0;width:min(360px,80%)}
+.okr{display:flex;flex-wrap:wrap;gap:6px;font-size:14px;color:#9FB0C2;margin-bottom:16px}
+.okr a{color:#E3E9EF;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.3)}
+.okr span+span::before{content:"/";margin-right:6px}
+a.karta{text-decoration:none;color:inherit}
+a.karta .dalej{display:inline-flex;align-items:center;gap:8px;margin-top:12px;font-weight:700;color:var(--ziel-c);font-size:15px}
+a.karta .dalej svg{width:30px;height:14px}
+.usl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,5vw,80px);align-items:center;padding:clamp(40px,5vw,70px) 0;border-bottom:1px solid var(--linia);scroll-margin-top:calc(var(--h) + 10px)}
+.usl:last-child{border-bottom:0}
+.usl:nth-child(even) .usl-f{order:2}
+.usl-f{margin:0;max-width:620px}
+.usl-f img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
+.usl h2{font-size:clamp(26px,2.6vw,36px)}
+.usl h2::before{content:"";display:block;width:44px;height:3px;background:var(--ziel);margin-bottom:16px}
+.usl p{margin-top:14px;color:var(--tekst2)}
+.usl ul{margin:16px 0 0;padding:0;list-style:none}
+.usl li{padding:7px 0 7px 26px;position:relative;color:var(--tekst)}
+.usl li::before{content:"";position:absolute;left:0;top:16px;width:14px;height:2px;background:var(--ziel)}
+.usl .btn{margin-top:22px}
+.pas{background:var(--szary)}
+.pas-in{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;justify-content:space-between}
+.pas h2{font-size:clamp(26px,2.8vw,38px);max-width:22ch}
+.pas p{margin-top:10px;color:var(--tekst2);max-width:40em}
+.typy{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.typ{background:#fff;border:1px solid var(--linia);display:flex;flex-direction:column}
+.typ figure{margin:0;aspect-ratio:4/3;overflow:hidden;background:var(--linia)}
+.typ img{width:100%;height:100%;object-fit:cover}
+.typ .tx{padding:22px 24px 26px;position:relative}
+.typ .tx::before{content:"";position:absolute;left:24px;top:0;width:44px;height:3px;background:var(--ziel)}
+.typ h3{margin:6px 0 8px}
+.typ p{color:var(--tekst2);font-size:16px}
+.typ.bez .tx{padding-top:30px}
+.real{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.real button{display:block;border:0;padding:0;background:var(--linia);cursor:zoom-in;position:relative;overflow:hidden}
+.real img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;transition:transform .5s}
+.real button:hover img{transform:scale(1.03)}
+.real span{position:absolute;left:0;bottom:0;background:rgba(8,26,43,.85);color:#fff;font-size:14px;padding:7px 12px}
+.uwaga{margin-top:26px;padding:18px 20px;border-left:4px solid var(--ziel);background:var(--szary);color:var(--tekst2);font-size:15.5px}
+.txt{max-width:46em}
+.txt h2{font-size:clamp(26px,2.6vw,36px);margin-top:40px}
+.txt h2:first-child{margin-top:0}
+.txt p{margin-top:14px;color:var(--tekst2)}
+.txt ul{margin:14px 0 0;padding-left:20px;color:var(--tekst2)}
+.fakty{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,5vw,80px);align-items:start}
+.rej{background:var(--szary);padding:26px 28px}
+.rej h3{margin-bottom:12px}
+.rej p{color:var(--tekst2);margin-top:6px}
+#lb{position:fixed;inset:0;z-index:100;background:rgba(5,14,24,.94);display:none;align-items:center;justify-content:center;padding:60px 16px}
+#lb.otw{display:flex}
+#lb figure{margin:0;text-align:center}
+#lb img{max-height:80svh;max-width:min(1000px,100%);width:auto;margin:0 auto}
+#lb p{color:#C9D3DD;margin-top:12px;font-size:15px}
+#lb button{position:absolute;width:52px;height:52px;border:0;background:rgba(255,255,255,.12);color:#fff;font-size:28px;cursor:pointer}
+#lb .x{top:12px;right:12px}#lb .p{left:12px;top:50%;transform:translateY(-50%)}#lb .n{right:12px;top:50%;transform:translateY(-50%)}
+@media (max-width:1080px){.real{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:760px){
+  .usl{grid-template-columns:minmax(0,1fr);gap:22px}
+  .usl:nth-child(even) .usl-f{order:0}
+  .typy,.fakty{grid-template-columns:minmax(0,1fr)}
+  .real{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .ph .puls{width:240px}
+}
 </style>
 </head>
 <body>
 <header class="top">
   <div class="wrap">
-    <a class="logo" href="#" aria-label="EKG-Decor - strona główna"><img src="img/logo-ekg.webp" width="345" height="253" alt="EKG-Decor - logo (wersja robocza)"></a>
+    <a class="logo" href="./" aria-label="EKG-Decor - strona główna"><img src="img/logo-ekg.webp" width="345" height="253" alt="EKG-Decor - logo"></a>
     <nav class="menu" id="menu">
-      <a href="#uslugi">Usługi</a>
-      <a href="#sciany">Ściany dekoracyjne</a>
-      <a href="#kolejnosc">Jak pracujemy</a>
-      <a href="#kontakt">Kontakt</a>
-      <a class="btn" href="#kontakt">Zapytaj o wycenę</a>
+      <a href="uslugi.html">Usługi</a><a href="sciany-dekoracyjne.html">Ściany dekoracyjne</a><a href="realizacje.html">Realizacje</a><a href="o-firmie.html">O firmie</a><a href="kontakt.html">Kontakt</a>
+      <a class="btn" href="kontakt.html">Zapytaj o wycenę</a>
     </nav>
     <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
   </div>
 </header>
-
 <main>
+
 <section class="hero" style="padding:0">
   <picture>
     <source media="(max-width:760px)" srcset="img/heromob-540.webp 540w, img/heromob-800.webp 800w, img/heromob-1100.webp 1100w" sizes="100vw">
@@ -222,7 +294,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--ziel);outline-of
     <h1>Wykończenia wnętrz w Czempiniu</h1>
     <p class="lead">Gładzie maszynowe, malowanie natryskowe, ściany dekoracyjne, drzwi, panele i zabudowy z płyt g/k. Od surowej ściany do wnętrza, w którym od razu chce się zamieszkać.</p>
     <svg class="puls" viewBox="0 0 420 60" fill="none" aria-hidden="true"><path d="M0 44H120L130 34L140 44L152 6L166 56L176 24L186 44H300V26L330 6L360 26V44H420" stroke="currentColor" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><rect x="322" y="24" width="7" height="7" fill="#fff" opacity=".55"/><rect x="331" y="24" width="7" height="7" fill="#fff" opacity=".55"/><rect x="322" y="33" width="7" height="7" fill="#fff" opacity=".55"/><rect x="331" y="33" width="7" height="7" fill="#fff" opacity=".55"/></svg>
-    <a class="btn" href="#kontakt">Zapytaj o wycenę <svg viewBox="0 0 30 14" fill="none" aria-hidden="true"><path d="M0 7H10L13 2L17 12L20 7H28M24 3L28 7L24 11" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    <a class="btn" href="kontakt.html">Zapytaj o wycenę <svg viewBox="0 0 30 14" fill="none" aria-hidden="true"><path d="M0 7H10L13 2L17 12L20 7H28M24 3L28 7L24 11" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
     <span class="mail">albo napisz: <a href="mailto:biuro.ekg.decor@gmail.com">biuro.ekg.decor@gmail.com</a></span>
   </div>
 </section>
@@ -234,34 +306,34 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--ziel);outline-of
       <p>Wykańczamy mieszkania, domy i lokale. Robimy całość albo wybrane etapy, od zabudowy z płyt g/k po ostatnią listwę.</p>
     </div>
     <div class="siatka">
-      <article class="karta duza">
+      <a href="uslugi.html#gladzie" class="karta duza">
         <figure><img src="img/gladzie-900.webp" srcset="img/gladzie-480.webp 480w, img/gladzie-900.webp 900w" sizes="(max-width:760px) 80vw, (max-width:1080px) 100vw, 620px" width="900" height="600" loading="lazy" alt="Nakładanie gładzi na ścianę pacą"></figure>
-        <div class="tx"><h3>Gładzie maszynowe i natryskowe</h3><p>Równe ściany i sufity pod malowanie. Gładź nakładana agregatem idzie szybko i daje jednolitą powierzchnię także na dużych metrażach.</p></div>
-      </article>
-      <article class="karta">
+        <div class="tx"><h3>Gładzie maszynowe i natryskowe</h3><p>Równe ściany i sufity pod malowanie. Gładź nakładana agregatem idzie szybko i daje jednolitą powierzchnię także na dużych metrażach.</p><span class="dalej">Więcej <svg viewBox="0 0 30 14" fill="none" aria-hidden="true"><path d="M0 7H10L13 2L17 12L20 7H28M24 3L28 7L24 11" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+      </a>
+      <a href="uslugi.html#malowanie" class="karta">
         <figure><img src="img/malowanie-480.webp" srcset="img/malowanie-480.webp 480w, img/malowanie-900.webp 900w" sizes="(max-width:760px) 80vw, (max-width:1080px) 50vw, 300px" width="480" height="320" loading="lazy" alt="Jasne wnętrze z równo pomalowanymi ścianami"></figure>
-        <div class="tx"><h3>Malowanie natryskowe</h3><p>Farba kładzie się równo, bez śladów wałka, również w narożnikach i na sufitach.</p></div>
-      </article>
-      <article class="karta">
+        <div class="tx"><h3>Malowanie natryskowe</h3><p>Farba kładzie się równo, bez śladów wałka, również w narożnikach i na sufitach.</p><span class="dalej">Więcej <svg viewBox="0 0 30 14" fill="none" aria-hidden="true"><path d="M0 7H10L13 2L17 12L20 7H28M24 3L28 7L24 11" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+      </a>
+      <a href="sciany-dekoracyjne.html" class="karta">
         <figure><img src="img/lamele-480.webp" srcset="img/lamele-480.webp 480w, img/lamele-900.webp 900w" sizes="(max-width:760px) 80vw, (max-width:1080px) 50vw, 300px" width="480" height="480" loading="lazy" alt="Ściana z lameli w salonie"></figure>
-        <div class="tx"><h3>Ściany dekoracyjne</h3><p>Beton architektoniczny, lamele, ściany 3D i cegiełki dekoracyjne.</p></div>
-      </article>
-      <article class="karta">
+        <div class="tx"><h3>Ściany dekoracyjne</h3><p>Beton architektoniczny, lamele, ściany 3D i cegiełki dekoracyjne.</p><span class="dalej">Więcej <svg viewBox="0 0 30 14" fill="none" aria-hidden="true"><path d="M0 7H10L13 2L17 12L20 7H28M24 3L28 7L24 11" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+      </a>
+      <a href="uslugi.html#drzwi" class="karta">
         <figure><img src="img/drzwi-480.webp" srcset="img/drzwi-480.webp 480w, img/drzwi-900.webp 900w" sizes="(max-width:760px) 80vw, (max-width:1080px) 50vw, 300px" width="480" height="518" loading="lazy" alt="Otwarte drzwi wewnętrzne do jasnego pokoju"></figure>
-        <div class="tx"><h3>Drzwi i ościeżnice</h3><p>Osadzamy drzwi wewnętrzne razem z ościeżnicami, z regulacją i wykończeniem.</p></div>
-      </article>
-      <article class="karta">
+        <div class="tx"><h3>Drzwi i ościeżnice</h3><p>Osadzamy drzwi wewnętrzne razem z ościeżnicami, z regulacją i wykończeniem.</p><span class="dalej">Więcej <svg viewBox="0 0 30 14" fill="none" aria-hidden="true"><path d="M0 7H10L13 2L17 12L20 7H28M24 3L28 7L24 11" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+      </a>
+      <a href="uslugi.html#panele" class="karta">
         <figure><img src="img/panele-480.webp" srcset="img/panele-480.webp 480w, img/panele-900.webp 900w" sizes="(max-width:760px) 80vw, (max-width:1080px) 50vw, 300px" width="480" height="720" loading="lazy" alt="Podłoga z paneli w jodełkę"></figure>
-        <div class="tx"><h3>Panele i listwy</h3><p>Układamy panele podłogowe i montujemy listwy przypodłogowe.</p></div>
-      </article>
-      <article class="karta">
+        <div class="tx"><h3>Panele i listwy</h3><p>Układamy panele podłogowe i montujemy listwy przypodłogowe.</p><span class="dalej">Więcej <svg viewBox="0 0 30 14" fill="none" aria-hidden="true"><path d="M0 7H10L13 2L17 12L20 7H28M24 3L28 7L24 11" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+      </a>
+      <a href="uslugi.html#gk" class="karta">
         <figure><img src="img/gk-480.webp" srcset="img/gk-480.webp 480w, img/gk-900.webp 900w" sizes="(max-width:760px) 80vw, (max-width:1080px) 50vw, 300px" width="480" height="360" loading="lazy" alt="Stelaż i płyty gipsowo-kartonowe w trakcie montażu"></figure>
-        <div class="tx"><h3>Zabudowy z płyt g/k</h3><p>Drobne zabudowy: wnęki, obudowy, półki i ścianki.</p></div>
-      </article>
-      <article class="karta">
+        <div class="tx"><h3>Zabudowy z płyt g/k</h3><p>Drobne zabudowy: wnęki, obudowy, półki i ścianki.</p><span class="dalej">Więcej <svg viewBox="0 0 30 14" fill="none" aria-hidden="true"><path d="M0 7H10L13 2L17 12L20 7H28M24 3L28 7L24 11" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+      </a>
+      <a href="uslugi.html#sufity" class="karta">
         <figure><img src="img/sufit-480.webp" srcset="img/sufit-480.webp 480w, img/sufit-900.webp 900w" sizes="(max-width:760px) 80vw, (max-width:1080px) 50vw, 300px" width="480" height="507" loading="lazy" alt="Korytarz z sufitem podwieszanym"></figure>
-        <div class="tx"><h3>Sufity rastrowe</h3><p>Podwieszamy sufity rastrowe w biurach, sklepach i lokalach usługowych.</p></div>
-      </article>
+        <div class="tx"><h3>Sufity rastrowe</h3><p>Podwieszamy sufity rastrowe w biurach, sklepach i lokalach usługowych.</p><span class="dalej">Więcej <svg viewBox="0 0 30 14" fill="none" aria-hidden="true"><path d="M0 7H10L13 2L17 12L20 7H28M24 3L28 7L24 11" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+      </a>
     </div>
   </div>
 </section>
@@ -277,7 +349,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--ziel);outline-of
         <li><b>Ściany 3D</b><span>panele z wyraźnym reliefem i grą światła</span></li>
         <li><b>Cegiełki dekoracyjne</b><span>różne rodzaje, od klasycznej cegły po gładkie płytki</span></li>
       </ul>
-      <p class="wlasne"><b>Własne dekoracje.</b> Jeśli żaden gotowy wzór nie pasuje, sami wymyślamy dekoracje z różnych materiałów.</p>
+      <p class="wlasne"><b>Własne dekoracje.</b> Jeśli żaden gotowy wzór nie pasuje, sami wymyślamy dekoracje z różnych materiałów.</p><a class="btn" style="margin-top:26px" href="sciany-dekoracyjne.html">Ściany dekoracyjne <svg viewBox="0 0 30 14" fill="none" aria-hidden="true"><path d="M0 7H10L13 2L17 12L20 7H28M24 3L28 7L24 11" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
     </div>
     <div class="galeria" id="galeria">
       <figure><img src="img/beton-900.webp" srcset="img/beton-480.webp 480w, img/beton-900.webp 900w" sizes="(max-width:760px) 72vw, (max-width:1080px) 33vw, 230px" width="900" height="945" loading="lazy" alt="Ściana z betonu architektonicznego"><figcaption>Beton architektoniczny</figcaption></figure>
@@ -304,62 +376,21 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--ziel);outline-of
   </div>
 </section>
 
-<section class="kontakt" id="kontakt">
-  <div class="wrap">
-    <div class="glowa"><h2>Zapytaj o wycenę</h2><p>Napisz, co jest do zrobienia i gdzie. Odezwiemy się z terminem oględzin.</p></div>
-    <div class="k-uk">
-      <form onsubmit="event.preventDefault();this.querySelector('.info').textContent='To podgląd strony, formularz zacznie wysyłać wiadomości po wdrożeniu.'">
-        <div><label for="f1">Imię</label><input id="f1" autocomplete="name"></div>
-        <div><label for="f2">Telefon lub e-mail</label><input id="f2" autocomplete="email"></div>
-        <div><label for="f3">Miejscowość</label><input id="f3"></div>
-        <div><label for="f4">Rodzaj prac</label><select id="f4"><option>Gładzie</option><option>Malowanie natryskowe</option><option>Ściana dekoracyjna</option><option>Drzwi i ościeżnice</option><option>Panele i listwy</option><option>Zabudowa g/k</option><option>Sufit rastrowy</option><option>Kilka z powyższych</option></select></div>
-        <div class="pelne"><label for="f5">Co jest do zrobienia</label><textarea id="f5" placeholder="np. mieszkanie 60 m², gładzie i malowanie"></textarea></div>
-        <div class="pelne"><button class="btn" type="submit">Wyślij zapytanie <svg viewBox="0 0 30 14" fill="none" aria-hidden="true"><path d="M0 7H10L13 2L17 12L20 7H28M24 3L28 7L24 11" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><p class="info" style="margin-top:12px">Odpowiadamy mailowo albo telefonicznie, jak będzie wygodniej.</p></div>
-      </form>
-      <div class="dane">
-        <h3>EKG-Decor Sp. z o.o.</h3>
-        <p>ul. Czereśniowa 15A/1<br>64-020 Czempiń</p>
-        <p>NIP 698-187-40-31</p>
-        <p><a href="mailto:biuro.ekg.decor@gmail.com">biuro.ekg.decor@gmail.com</a></p>
-        <iframe class="mapa" title="Mapa dojazdu" data-src="https://www.google.com/maps?q=Czere%C5%9Bniowa+15A,+64-020+Czempi%C5%84&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-      </div>
-    </div>
-  </div>
-</section>
-</main>
+<section class="pas"><div class="wrap pas-in"><div><h2>Masz do zrobienia mieszkanie, dom albo lokal?</h2><p>Napisz, co jest do zrobienia i gdzie. Odezwiemy się z terminem oględzin i wyceną.</p></div><a class="btn" href="kontakt.html">Zapytaj o wycenę <svg viewBox="0 0 30 14" fill="none" aria-hidden="true"><path d="M0 7H10L13 2L17 12L20 7H28M24 3L28 7L24 11" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></section>
 
+</main>
 <footer class="stopka">
   <div class="wrap">
-    <img src="img/logo-ekg.webp" width="345" height="253" alt="EKG-Decor - logo (wersja robocza)" loading="lazy">
-    <p class="nota">Logo jest w wersji roboczej i zostało użyte tymczasowo. Zdjęcia w podglądzie są poglądowe, na docelowej stronie będą Państwa realizacje.</p>
+    <img src="img/logo-ekg.webp" width="345" height="253" alt="EKG-Decor - logo" loading="lazy">
+    <p class="nota">EKG-Decor Sp. z o.o., ul. Czereśniowa 15A/1, 64-020 Czempiń. Gładzie, malowanie natryskowe, ściany dekoracyjne, drzwi, panele, zabudowy g/k i sufity rastrowe. <a href="mailto:biuro.ekg.decor@gmail.com">biuro.ekg.decor@gmail.com</a></p>
     <div class="dol">
-      <span>© 2026 EKG-Decor Sp. z o.o., Czempiń</span>
-      <a class="wylinka-badge" href="https://wylinka.pl/?utm_source=ekg-decor&amp;utm_medium=stopka&amp;utm_campaign=wykonanie" rel="noopener" title="Strona wykonana przez Wylinka"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="currentColor"><path d="M9.8 22.8l-1.2-7.9 2.2-3.7 15.5 4.6-.5 1.5-7.2 5.5 4.7 15.6 5-15.6 7 0 4.1 12.7-4.2-.9-2.6 1.8-.8-2.2-5.3 15.6-4.3 0 .4 .2-2.1 2.8-1.3-1.1 1.1-1.4-3.1 .2-.1-1.7 2.2-.1-5.7-16.5-4.8 .6-.8 3.1 0 .5-.3 .5 .8 2.2-1.6 .5-.4-1.3-.8 1.6-1.5-.8 .8-1.6-1.4 .6-.6-1.6 2.3-.8 .2-.4 1.3-4.8 5.9-.8-2.4-6.9zM15.2 13.7l-.1-.4-.4 .8-.1 .8 .1 1 .1 .4 .3 .7 .3-.9 .1-.7 0-.8z"/><path class="wy-pod" d="M37.1 49.8l-4.5-13.3 2.6-1.8 4.2 .9 .9 2.8 3-9.7 0-.5 .1-.8 3.2-8.4 .5-1 .6-1 .9-1.1 1.3-1 1.1-.7 1.4-.5 1.4-.3 .7 0 .9 0 1.2 .3 1.4 .6 .8 .5 .7 .7 .6 .7 .5 .9 .3 .9 .1 .9 0 .8-.2 .9-.5 .9-.5 .6-.7 .5-.7 .3-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.6-.1-.6-.3-.7-.4-.5-.4-.4-.5-.3-.6-.3-.7 0-.7 .1-.6 .1-.5 .4-.5 .5-.3 .5-.2 .7-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1-2.1-2.8 .4-.2z"/><path class="wy-old" d="M40.8 50l.4-.2-4.1 0-4.2-12.5 2.5-1.7 4.3 .9 .6 1.9 .6-1.6 0-.3 2.4-7.8 0-.5 .1-.8 3.2-8.4 .4-.8 .6-.9 .9-1.2 .9-.9 1.3-.8 1.4-.6 1.2-.3 1.4-.1 1.3 .1 .6 .2 .8 .3 1.1 .6 .9 .7 .7 .9 .5 .9 .3 .9 .1 1.1-.1 .9-.3 .9-.4 .7-.6 .7-.6 .4-.6 .2-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.5-.1-.6-.2-.6-.3-.5-.4-.5-.5-.3-.6-.3-.7-.1-.6 0-.6 .1-.6 .3-.6 .5-.3 .4-.2 .5-.1 .5-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1zM49.6 17.1l.6 1.7-1.5 1.9 .4 .4 1.8-2.1-.7-2.1zM48.1 28.3l.5 1.8-1.7 1.8 .4 .4 1.9-2-.6-2.2zM37.9 41.7l1.7-1.5-.4-.4-1.7 1.4zM42.6 38.7l-1.5 2.8 1.1 2-1.3 2.6 .5 .2 1.5-2.8-1.1-2 1.4-2.5z"/></svg><span>wykonanie: <b>Wylinka</b></span></a>
+      <span>© <span id="rok">2026</span> EKG-Decor Sp. z o.o., Czempiń · <a href="polityka-prywatnosci.html">Polityka prywatności</a></span>
+      <a class="wylinka-badge" href="https://wylinka.pl/?utm_source=ekg-decor.pl&amp;utm_medium=stopka&amp;utm_campaign=wykonanie" rel="noopener" title="Strona wykonana przez Wylinka"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="currentColor"><path d="M9.8 22.8l-1.2-7.9 2.2-3.7 15.5 4.6-.5 1.5-7.2 5.5 4.7 15.6 5-15.6 7 0 4.1 12.7-4.2-.9-2.6 1.8-.8-2.2-5.3 15.6-4.3 0 .4 .2-2.1 2.8-1.3-1.1 1.1-1.4-3.1 .2-.1-1.7 2.2-.1-5.7-16.5-4.8 .6-.8 3.1 0 .5-.3 .5 .8 2.2-1.6 .5-.4-1.3-.8 1.6-1.5-.8 .8-1.6-1.4 .6-.6-1.6 2.3-.8 .2-.4 1.3-4.8 5.9-.8-2.4-6.9zM15.2 13.7l-.1-.4-.4 .8-.1 .8 .1 1 .1 .4 .3 .7 .3-.9 .1-.7 0-.8z"/><path class="wy-pod" d="M37.1 49.8l-4.5-13.3 2.6-1.8 4.2 .9 .9 2.8 3-9.7 0-.5 .1-.8 3.2-8.4 .5-1 .6-1 .9-1.1 1.3-1 1.1-.7 1.4-.5 1.4-.3 .7 0 .9 0 1.2 .3 1.4 .6 .8 .5 .7 .7 .6 .7 .5 .9 .3 .9 .1 .9 0 .8-.2 .9-.5 .9-.5 .6-.7 .5-.7 .3-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.6-.1-.6-.3-.7-.4-.5-.4-.4-.5-.3-.6-.3-.7 0-.7 .1-.6 .1-.5 .4-.5 .5-.3 .5-.2 .7-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1-2.1-2.8 .4-.2z"/><path class="wy-old" d="M40.8 50l.4-.2-4.1 0-4.2-12.5 2.5-1.7 4.3 .9 .6 1.9 .6-1.6 0-.3 2.4-7.8 0-.5 .1-.8 3.2-8.4 .4-.8 .6-.9 .9-1.2 .9-.9 1.3-.8 1.4-.6 1.2-.3 1.4-.1 1.3 .1 .6 .2 .8 .3 1.1 .6 .9 .7 .7 .9 .5 .9 .3 .9 .1 1.1-.1 .9-.3 .9-.4 .7-.6 .7-.6 .4-.6 .2-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.5-.1-.6-.2-.6-.3-.5-.4-.5-.5-.3-.6-.3-.7-.1-.6 0-.6 .1-.6 .3-.6 .5-.3 .4-.2 .5-.1 .5-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1zM49.6 17.1l.6 1.7-1.5 1.9 .4 .4 1.8-2.1-.7-2.1zM48.1 28.3l.5 1.8-1.7 1.8 .4 .4 1.9-2-.6-2.2zM37.9 41.7l1.7-1.5-.4-.4-1.7 1.4zM42.6 38.7l-1.5 2.8 1.1 2-1.3 2.6 .5 .2 1.5-2.8-1.1-2 1.4-2.5z"/></svg><span>wykonanie: <b>Wylinka</b></span></a>
     </div>
   </div>
 </footer>
+<div class="mob" id="mob"><a class="m1" href="mailto:biuro.ekg.decor@gmail.com">Napisz</a><a class="m2" href="kontakt.html">Zapytaj o wycenę</a></div>
 
-<div class="mob" id="mob"><a class="m1" href="mailto:biuro.ekg.decor@gmail.com">Napisz</a><a class="m2" href="#kontakt">Zapytaj o wycenę</a></div>
-
-<script>
-(function(){
-  var b=document.getElementById('burger'),m=document.getElementById('menu');
-  b.addEventListener('click',function(){var o=m.classList.toggle('otw');b.classList.toggle('otw',o);b.setAttribute('aria-expanded',o)});
-  m.addEventListener('click',function(e){if(e.target.tagName==='A'){m.classList.remove('otw');b.classList.remove('otw');b.setAttribute('aria-expanded','false')}});
-  var mob=document.getElementById('mob'),cta=document.querySelector('.hero .btn');
-  if('IntersectionObserver' in window){
-    new IntersectionObserver(function(e){mob.classList.toggle('widac',!e[0].isIntersecting&&e[0].boundingClientRect.top<0)}).observe(cta);
-    var map=document.querySelector('.mapa');
-    new IntersectionObserver(function(e,o){if(e[0].isIntersecting){map.src=map.dataset.src;o.disconnect()}},{rootMargin:'300px'}).observe(map);
-  }
-  // przeciąganie galerii myszą
-  [document.getElementById('galeria'),document.querySelector('.siatka')].forEach(function(g){
-    var x0,s0,d=false;
-    g.addEventListener('mousedown',function(e){d=true;x0=e.pageX;s0=g.scrollLeft;g.style.scrollSnapType='none'});
-    window.addEventListener('mouseup',function(){if(d){d=false;g.style.scrollSnapType=''}});
-    g.addEventListener('mousemove',function(e){if(d){e.preventDefault();g.scrollLeft=s0-(e.pageX-x0)}});
-  });
-})();
-</script>
+<script src="app.js?v=1" defer></script>
 </body>
 </html>
